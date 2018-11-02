@@ -1,10 +1,1 @@
 1.[Home](https://github.com/jovixv/dataforseo_client/wiki/Home/)
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
