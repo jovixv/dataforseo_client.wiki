@@ -6,4 +6,4 @@ That's how it can be done:
  require_once 'pathToYourVendor/autoload.php'; 
 ```
 
-You can skip this step if the **autoload.php** file had already been connected in your scripts.  
+You can skip this step if the **autoload.php** file has already been connected in your scripts.  
