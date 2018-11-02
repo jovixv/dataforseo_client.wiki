@@ -1,10 +1,10 @@
 
-**В данном wiki, используется такое понятие как модель, модель представляется собой класс реализующий функционал запроса к api. Для примера была взята модель RelatedKeywords из KeywordFinder**
+**In this Wiki we refer to the concept of the model, which constitutes a class that implements the functionality of an API request. Examples were drawn from the RelatedKeywords model of the KeywordFinder API. 
 
 
 _**Step 1.**_
 
-Первое что нам нужно сделать, это добавить основной класс DFSClient и выбранной вами модели в пространство имен. 
+First things first, we have to copy the main class DFSClient from any model and add it to the namespace.
 
 ```php
 use DFSClient\DFSClient;
@@ -12,21 +12,21 @@ use DFSClient\Models\KeywordsFinderApi\Related_Keywords\RelatedKeywords;
  ```
 
 _**Step 2.**_ 
-Необходимо инициализировать наши объекты. 
+You'll need to initialize objects.
 
-**В конструкторе DFSClient вы обязаны указать логин и пароль для доступа к api, это обязательные аргументы.**
+**You must specify your DataForSEO credentials in the DFSClient constructor. Login and password are compulsory to access APIs involved.**
 
 ```php
- $DFSClient = new DFSClient('SET Your Login', 'SET Your Password'); // Инициализация клиента
- $model     = new RelatedKeywords(); //инициализация нужной вам модели. 
+ $DFSClient = new DFSClient('SET Your Login', 'SET Your Password'); // Client's initialization
+ $model     = new RelatedKeywords(); //initialization of the needed model. 
 ```
 Step 3. 
-После инициализации модели вы можете ее использовать, как билдер, все доступные параметры можете найти в документации [Builder](http://test.com)
+After model's initialization, you can use it as a builder -- all available parameters are available in the documentation.  [Builder](http://test.com)
 
-Метод **->setOpt('field','param')**  задает параметры которые требует dfsAPI для запроса, иными словами задает payload.
-Первый аргумент, это имя параметра, второй его значения. Значения могут быть, int, string, array. Необходимые имена параметров для выбранного вами Api-endpoint вы сможете найти на https://docs.dataforseo.com
+Method **->setOpt('field','param')**  sets the parameters required by DFSapi to make a request; in other words it sets a payload.
+The first argument is the parameter's name, the second is its values. Values can be int, string, array. Names of parameters which are necessary for the chosen API-endpoint can be found at https://docs.dataforseo.com. 
 
-Meтод **-get()** это метод, который выполняет сам запрос к api, обрабатывает данные и отдает вам [ResponseCollection](http://test.com). Прошу заметить **get** **не является** "**методом http запроса.**" Это внутренний метод, для получения данных. 
+Method **-get()** handles request to the api, processes data and provides you with [ResponseCollection](http://test.com). Please, notice that **get** **is not** "**the http request method.**" It's the internal method used for data retrieval. 
 
 ```php
 $completed  = $model->setOpt('keyword','big data')
@@ -37,7 +37,7 @@ $completed  = $model->setOpt('keyword','big data')
 ```
 _**Step 3**_
 
-Третий шаг заключается, в проверке успешности запроса. 
+The third step is to verify the request's success. 
 
 ```php
 if (!$completed->isSuccessFul())
@@ -46,12 +46,12 @@ if (!$completed->isSuccessFul())
 
 _**Step 4**_
 
-После того как запрос выполнен успешно, вы можете обрабатывать ваши данные, которые уже получены. 
-Исходя из описанного кода выше, вы имеете переменную $completed, которая хранит в себе объект ResponseCollection. 
+Upon the successful completion of the request, you can process the obtained data. 
+From the code described above, you have the $completed variable, which stores the ResponseCollection object. 
 
-**ВНИМАНИЕ** 
+**ATTENTION** 
 
-ResponseCollection по себе является простым объектом реализующим Traversable - ItteratorAgregate, и все настроено таким образом, что если вы будете итерировать вашу переменную $completed как описано ниже, внутри цикла вы получаете **основные данные** из response dataforseo api. На первый взгляд это кажется магически и не понятно. Но просто представьте что во время прохождения цикла по этой переменной она ставится массивом с основным результатом, в тот момент когда данная переменная не итерируется вы можете обращаться с ней как с объектом,при этом объект сформирован из json ответа. Вот что я имею ввиду, любое api DataForSeo в своих ответах возвращает, status, что бы получить статус вы можете сделать так:
+ResponseCollection is a simple object implementing the Traversable - ItteratorAgregate. Everything is configured in such a way that if you iterate the $completed variable as described below, you will get **main data** from the response of dataforseoapi. At the first glance it may seem a little sophisticated. Но просто представьте что во время прохождения цикла по этой переменной она ставится массивом с основным результатом, в тот момент когда данная переменная не итерируется вы можете обращаться с ней как с объектом,при этом объект сформирован из json ответа. Вот что я имею ввиду, любое api DataForSeo в своих ответах возвращает, status, что бы получить статус вы можете сделать так:
 
 ```php
 $completed->status  // получит статус, который находит в json ответе DataForSeo
