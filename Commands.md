@@ -1,1 +1,0 @@
-The commands that are available will vary depending on which framework you're using. The following table shows the commands available and what framework they're available in.
