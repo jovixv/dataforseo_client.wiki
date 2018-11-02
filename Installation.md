@@ -9,6 +9,6 @@ You must then modify your composer.json file and run composer update to include 
 }
 ```
 Otherwise, you can install it via console: 
-```composer require "jovixv/dataforseo_client:v1.0.1-alpha" ``` 
+ **composer require "jovixv/dataforseo_client:v1.0.1-alpha"**  
 
 At this time the package is still in at the stage of active development and as such does not have a stable release. You may need to set your minimum-stability to dev.
