@@ -1,9 +1,9 @@
 
-По скольку библиотеку вы установили через компосер, убедитесь что бы подключили файл **autoload.php**. 
+Since you used a composer to install the library, make sure the **autoload.php** file is connected. 
 
-Делается это так:
+That's how it can be done:
 ```php 
  require_once 'pathToYourVendor/autoload.php'; 
 ```
 
-Если же у вас уже был autload.php подключен ранее в ваших скриптах, вы можете пропустить этот шаг. 
+You can skip this step if the **autoload.php** file had already been connected in your scripts.  
