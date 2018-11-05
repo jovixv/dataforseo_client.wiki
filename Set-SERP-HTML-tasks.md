@@ -14,10 +14,10 @@ Method: **::getAfterMerge($pool)** - creates a single payload out of the list of
 require_once '../vendor/autoload.php';
 
 use DFSClient\DFSClient;
-use DFSClient\Models\SERP_API\SettingSerpHtmlTasks;
+use DFSClient\Models\SERP_API\SettingsExtraSerpTasks;
 
 $DFSClient = new DFSClient('Your Login','Your Password');
-$model     = new SettingSerpHtmlTasks();
+$model     = new SettingsExtraSerpTasks();
 
 $pool=[]; // array with objects.
 
@@ -31,7 +31,7 @@ for($i=0; $i<3; $i++){
 
 
 // run request to api.
-$completed = SettingSerpHtmlTasks::getAfterMerge($pool);
+$completed = SettingsExtraSerpTasks::getAfterMerge($pool);
 
 if (!$completed->isSuccessful())
     dd($completed);
