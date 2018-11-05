@@ -7,7 +7,7 @@
 **Внимание**
 Каждая модель имеет ряд своих конфигураций, для определения можно ли в этой модели использовать несколько массивов в payload используется свойство $isSupportedMerge, если вы пытаетесь использовать несколько массивов где это запрещено вы получите Exeption or die. 
 
-### Пример использование, с одним массивом в payload.
+### Пример использования, с одним массивом в payload.
 
 Метод: **get()** - выполняет запрос к api и возвращает объект [ResponseCollection](https://github.com/jovixv/dataforseo_client/wiki/ResponseCollection)
 
@@ -44,7 +44,7 @@ foreach ($completed as $key=>$item){
 
 Метод: **::getAfterMerge($pool)** - создает единый payload из списка объектов,  выполняет одиночный запрос к api, где payload содержит массивы c postId или без, и возвращает объект [ResponseCollection](https://github.com/jovixv/dataforseo_client/wiki/ResponseCollection)
 
-### Пример использование, с несколькими массивами в payload.. 
+### Пример использования, с несколькими массивами в payload.. 
 
 ```php
 $DFSClient = new DFSClient('SET Your Login','SET Your Login');
