@@ -20,7 +20,12 @@ You'll need to initialize objects.
  $DFSClient = new DFSClient('SET Your Login', 'SET Your Password'); // Client's initialization
  $model     = new RelatedKeywords(); //initialization of the needed model. 
 ```
-Step 3. 
+**If you're using CMS or framework, or just a file structure, you don't need to initialize this object everytime. It would be enough to do it once, before calling the DFS Client models.** DFSClient is implemented as a singelton. 
+```php
+ $DFSClient = new DFSClient('SET Your Login', 'SET Your Password'); // Initialization of the client.
+```
+
+_**Step 3.**_  
 After model's initialization, you can use it as a builder -- all available parameters are available in the documentation.  [Builder](http://test.com)
 
 Method **->setOpt('field','param')**  sets the parameters required by DFSapi to make a request; in other words it sets a payload.
