@@ -1,0 +1,5 @@
+Amazon API provides TOP100 results from Amazon results pages based on a keyword (product). Moreover, you can get HTML of results pages by using Amazon HTML API. Using the Amazon ASIN for a particular product you can get a full list of ASINs assigned to different modifications of this product (ASIN is the unique identifier of a product assigned by Amazon).
+
+The operating principle of Amazon API is similar to Rank Tracker API. The main difference is that with Amazon API you don’t recive all completed results at once. What you recive is a list of task_id of completed results, so each result should be requested separately using its task_id. This is due to huge amounts of data included in each Amazon API task.
+
+Tasks with higher priority are processed faster. Therefore, the delivery of such results takes less time.
