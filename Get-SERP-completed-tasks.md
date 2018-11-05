@@ -11,9 +11,9 @@ use DFSClient\DFSClient;
 use DFSClient\Models\SERP_API\GetSerpCompletedTasks;
 
 $DFSClient = new DFSClient('Your Login','Your Password');
-$completed   = new GetSerpCompletedTasks();
+$model = new GetSerpCompletedTasks();
 
-$model->get(); // if you want add task_id, use ->setExtraToRequestUrl($task_id);
+$completed = $model->get(); // if you want add task_id, use ->setExtraToRequestUrl($task_id);
 
 if (!$completed->isSuccessful())
     dd($completed);
