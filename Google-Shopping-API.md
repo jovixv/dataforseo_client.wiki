@@ -10,7 +10,7 @@ The operating principle of the Google Shopping API is similar to that of the Ran
 * [Get Google Shopping results by task_id](https://github.com/jovixv/dataforseo_client/wiki/Get-Google-Shopping-results-by-task_id)
 ### Google Shopping HTML
 * [Set Google Shopping HTML tasks](https://github.com/jovixv/dataforseo_client/wiki/Set-Google-Shopping-HTML-tasks)
-* [Get Google Shopping HTML completed tasks]https://github.com/jovixv/dataforseo_client/wiki/Get-Google-Shopping-HTML-completed-tasks)
+* [Get Google Shopping HTML completed tasks](https://github.com/jovixv/dataforseo_client/wiki/Get-Google-Shopping-HTML-completed-tasks)
 * [Get Google Shopping HTML results by task_id](https://github.com/jovixv/dataforseo_client/wiki/Get-Google-Shopping-HTML-results-by-task_id)
 ### Google Shopping Shops
 * [Set Google Shopping Shops tasks](https://github.com/jovixv/dataforseo_client/wiki/Set-Google-Shopping-Shops-tasks)
