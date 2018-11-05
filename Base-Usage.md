@@ -51,13 +51,13 @@ From the code described above, you have the $completed variable, which stores th
 
 **ATTENTION** 
 
-ResponseCollection is a simple object implementing the Traversable - ItteratorAgregate. Everything is configured in such a way that if you iterate the $completed variable as described below, you will get **main data** from the response of dataforseoapi. At the first glance it may seem a little sophisticated. Но просто представьте что во время прохождения цикла по этой переменной она ставится массивом с основным результатом, в тот момент когда данная переменная не итерируется вы можете обращаться с ней как с объектом,при этом объект сформирован из json ответа. Вот что я имею ввиду, любое api DataForSeo в своих ответах возвращает, status, что бы получить статус вы можете сделать так:
+ResponseCollection is a simple object implementing the Traversable - ItteratorAgregate. Everything is configured in such a way that if you iterate the $completed variable as described below, you will get **main data** from the response of DataForSEO API. At first glance, it may seem a little sophisticated. However, it's easy to understand if you imagine that while passing the cycle under this variable, it's becoming an array containing the main result. When the given variable isn't being iterated, you can treat it like an object - in so doing, the object is a subset of the JSON response. Basically, it says any DataForSEO API returns the status with its responses. Here's how you can get the status: 
 
 ```php
-$completed->status  // получит статус, который находит в json ответе DataForSeo
-$completed->results_time // получит время выполнения, которое находилось в json ответе DataForSeo
+$completed->status  // will get the status from the JSON response of DataForSEO.
+$completed->results_time // will get the execution time from the JSON response of DataForSEO.
 ```
-Как я уже говорил, за пример было Взято api-endpoint RelatedKeywords. Ответ этого api имеет такую схему. 
+As mentioned above, we took the RelatedKeywords API-endpoint as an example. The response of this API has the following pattern: 
 
 ```json
 {
@@ -95,7 +95,7 @@ $completed->results_time // получит время выполнения, ко
 }
 ```
 
-Когда вы итерируете $completed в цикле foreach, получается так, как будто бы он смотрит в 
+When iterating $completed in the foreach cycle, it seems that it refers to  
 ```json
             "related": [
                 {
@@ -112,7 +112,7 @@ $completed->results_time // получит время выполнения, ко
             ]
 ```
 
-Вот так выглядит сама итерация. 
+Here's how iteration looks like 
 
 ```php
 foreach ($completed as $key=>$item) {
@@ -121,7 +121,7 @@ foreach ($completed as $key=>$item) {
 ```
 
 
-Вот так выглядит весь код:
+Here's how all the code looks like: 
 
 ```php
 
