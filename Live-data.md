@@ -47,7 +47,7 @@ foreach ($completed as $key=>$item){
 ### Пример использование, с несколькими массивами в payload.. 
 
 ```php
-$DFSClient = new DFSClient('igrolan@gmail.com','8CKHKXM8YnGoFJfr');
+$DFSClient = new DFSClient('SET Your Login','SET Your Login');
 $model     = new SearchVolumeForKeywordLive();
 
 $pool=[]; // array with objects. 
