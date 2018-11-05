@@ -1,4 +1,4 @@
-# Get SERP Results Taks
+# Get SERP Completed Tasks
 
 Original docs can be found at https://docs.dataforseo.com/?php#search-volume-for-keyword
 
