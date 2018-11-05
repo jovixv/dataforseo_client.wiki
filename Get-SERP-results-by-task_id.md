@@ -14,7 +14,7 @@ $DFSClient = new DFSClient('Your Login','Your password');
 $model   = new GetSerpResultsByTaskId();
 $task_id = 100;
 
-$completed = $model->setExtraToRequestUrl($task_id)->get(); // if you want add task_id, use ->setExtraToRequestUrl($task_id);
+$completed = $model->setExtraToRequestUrl($task_id)->get(); 
 
 if (!$completed->isSuccessful())
     dd($completed);
