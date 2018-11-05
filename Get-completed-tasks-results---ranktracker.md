@@ -12,7 +12,7 @@ use DFSClient\Models\RankTrackerApi\GetRankTasksResults;
 
 
 $DFSClient = new DFSClient('Your Login','Your Password');
-$model     = new GetRankTasksResults();
+$completed = $model     = new GetRankTasksResults();
 
 $model->get(); // if you want add task_id, use ->setExtraToRequestUrl($task_id);
 
