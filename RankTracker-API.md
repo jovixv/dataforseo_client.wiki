@@ -8,3 +8,10 @@ You also can receive results of completed tasks using task_id or we can send the
 
 The time of results delivery is less for those tasks which priority is high. 
 
+[Set Tasks - RankTraker](https://github.com/jovixv/dataforseo_client/wiki/Set-tasks---ranktracker)
+
+[Get Completed Tasks - RankTracker](https://github.com/jovixv/dataforseo_client/wiki/Get-completed-tasks-results---ranktracker)
+
+
+
+
