@@ -54,7 +54,7 @@ for($i=0; $i<3; $i++){
   $pool[] = $model::setOpt('key', 'seo'.$i) // seo0,seo1,seo2.
         ->setOpt('loc_name_canonical', 'United States' )
         ->setOpt('language', 'en');
-       //->setPostId($i); - you can use postId method, if you want send custom id for payload array.
+       //->setPostId($i); - you can use postId method, if you want set custom id for each array in payload.
 }
 
 // run request to api. 
