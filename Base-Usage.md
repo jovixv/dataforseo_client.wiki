@@ -1,10 +1,10 @@
 
-**In this Wiki we refer to the concept of the model, which constitutes a class that implements the functionality of an API request. Examples were drawn from the RelatedKeywords model of the KeywordFinder API. 
+In this Wiki we refer to the concept of the model, which constitutes a class that implements the functionality of an API request. Examples were drawn from the RelatedKeywords model of the KeywordFinder API. 
 
 
 _**Step 1.**_
 
-First things first, we have to copy the main class DFSClient from any model and add it to the namespace.
+First things first, we have to copy the main DFSClient class along with the necessary models and add them to the namespace.
 
 ```php
 use DFSClient\DFSClient;
@@ -14,7 +14,7 @@ use DFSClient\Models\KeywordsFinderApi\Related_Keywords\RelatedKeywords;
 _**Step 2.**_ 
 You'll need to initialize objects.
 
-**You must specify your DataForSEO credentials in the DFSClient constructor. Login and password are compulsory to access APIs involved.**
+**You must specify your DataForSEO credentials in the DFSClient constructor. Login and password are compulsory to access the APIs involved.**
 
 ```php
  $DFSClient = new DFSClient('SET Your Login', 'SET Your Password'); // Client's initialization
