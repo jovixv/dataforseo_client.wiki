@@ -7,7 +7,7 @@
 
 ## DataForSEO APIs ##
 
-* [[RankTracker API]]
+* [[**RankTracker API**]]
     * [[Set tasks - ranktracker]]
     * [[Get completed tasks results - ranktracker]]
 * [[SERP API]]
