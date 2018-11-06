@@ -10,6 +10,7 @@ Method: **::getAfterMerge($pool)** - creates a single payload out of the list of
 ### Use case with several arrays in the payload.
 
 ```php
+
 require_once '../vendor/autoload.php';
 
 use DFSClient\DFSClient;
@@ -32,8 +33,6 @@ $completed = SettingGoogleShoppingTasks::getAfterMerge($pool);
 
 if (!$completed->isSuccessful())
     dd($completed);
-
-echo 'count: '.$completed->count();
 
 foreach ($completed as $key=>$item){
     dump($item);
