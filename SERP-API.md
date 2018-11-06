@@ -6,6 +6,7 @@ The operating principle of SERP API is similar to Rank Tracker API. The main dif
 
 The time of results delivery is less for high-priority tasks.
 
+***
 ### SERP API
 * [Set SERP tasks](https://github.com/jovixv/dataforseo_client/wiki/Set-SERP-tasks)
 * [Get SERP completed tasks](https://github.com/jovixv/dataforseo_client/wiki/Get-SERP-completed-tasks)
