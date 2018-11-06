@@ -9,11 +9,11 @@ Method: **get()** - calls api and returns an object [ResponseCollection](https:/
 require_once '../../../vendor/autoload.php';
 
 use DFSClient\DFSClient;
-use DFSClient\Models\OnPageApi\GetPages;
+use DFSClient\Models\OnPageApi\GetFilteredPages;
 
 
 $DFSClient = new DFSClient('login','password');
-$model     = new GetPages();
+$model     = new GetFilteredPages();
 
 $completed = $model->get();
 
