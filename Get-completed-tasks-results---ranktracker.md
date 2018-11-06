@@ -1,6 +1,6 @@
 # Get Rank Tracker Completed Tasks
 
-Original docs can be found at https://docs.dataforseo.com/?php#search-volume-for-keyword
+Original docs can be found at https://docs.dataforseo.com/#get-rank-tasks-results
 
 Method: **get()** - calls api and returns an object [ResponseCollection](https://github.com/jovixv/dataforseo_client/wiki/ResponseCollection)
 
