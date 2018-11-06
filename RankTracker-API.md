@@ -1,3 +1,5 @@
+Original docs can be found at https://docs.dataforseo.com/#rank-tracker-api
+
 Rank Tracker API helps to find rankings of a website in the result pages of the specified search engines.
 
 The tasks' setting is made by a few clients streams. At the same time, few other clients streams constantly request our service to pick completed tasks from the queue.
