@@ -10,7 +10,6 @@ Method: **::getAfterMerge($pool)** - creates a single payload out of the list of
 ### Use case with several arrays in the payload.
 
 ```php
-
 require_once '../vendor/autoload.php';
 
 use DFSClient\DFSClient;
