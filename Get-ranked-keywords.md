@@ -20,7 +20,7 @@ use DFSClient\Models\KeywordsFinderApi\Ranked_Keywords\RankedKeywords;
 $DFSClient = new DFSClient('login','password');
 $model     = new RankedKeywords();
 
-$completed  = $model->setOpt('keyword','big data')
+$completed  = $model->setOpt('domain','keywordfox.com')
     ->setOpt('language', 'en')
     ->setOpt('country_code', 'US')
     ->get();
