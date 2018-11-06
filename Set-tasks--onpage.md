@@ -16,7 +16,7 @@ use DFSClient\DFSClient;
 use DFSClient\Models\OnPageApi\SettingTasks;
 
 
-$DFSClient = new DFSClient('igrolan@gmail.com','8CKHKXM8YnGoFJfr');
+$DFSClient = new DFSClient('login','password');
 $model     = new SettingTasks();
 
 for($i=0;$i<1;$i++){
