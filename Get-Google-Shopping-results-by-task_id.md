@@ -1,4 +1,4 @@
-# Get SERP results by task_idGet Google Shopping results by task_id
+# Get Google Shopping results by task_id
 
 Original docs can be found at https://docs.dataforseo.com/#get-google-shopping-results-by-task_id
 
