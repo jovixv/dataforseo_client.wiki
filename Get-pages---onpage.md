@@ -14,8 +14,8 @@ use DFSClient\Models\OnPageApi\GetPages;
 
 $DFSClient = new DFSClient('login','password');
 $model     = new GetPages();
-
-$completed = $model->get();
+$task_id = '46434';
+$completed = $model->setExtraToRequestUrl($task_id)->get();
 
 if (!$completed->isSuccessful())
     dd($completed);
