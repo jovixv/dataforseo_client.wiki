@@ -1,6 +1,6 @@
 # Get SERP results by task_id
 
-Original docs can be found at https://docs.dataforseo.com/?php#search-volume-for-keyword
+Original docs can be found at https://docs.dataforseo.com/#get-serp-results-by-task_id
 
 Method: **get()** - calls api and returns an object [ResponseCollection](https://github.com/jovixv/dataforseo_client/wiki/ResponseCollection)
 
