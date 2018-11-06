@@ -16,7 +16,7 @@ require_once '../vendor/autoload.php';
 use DFSClient\DFSClient;
 use DFSClient\Models\MerchantApi\Google_Shopping\SettingGoogleShoppingHtmlTasks;
 
-$DFSClient = new DFSClient(Your Login','Your Password');
+$DFSClient = new DFSClient('Your Login','Your Password');
 $model   = new SettingGoogleShoppingHtmlTasks();
 
 $pool=[]; // array with objects.
