@@ -4,7 +4,7 @@ Please note, if you post, for instance, 100 keywords and at least one of them is
 
 The operating principle of Keywords Data API is similar to Rank Tracker API. The main difference is that you don’t receive all complete results at once - you receive a list of task_id which results are complete after you can receive each result separately. This is due to the fact that each of the tasks holds huge amounts of data.
 
-# AT NOW AVAILABLE ONLY LIVE DATA
+# CURRENTLY, YOU CAN USE ONLY LIVE DATA
 ***
 
 * [Search Volume For Keyword](https://github.com/jovixv/dataforseo_client/wiki/Search-Volume-for-Keyword)
