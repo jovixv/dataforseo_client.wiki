@@ -1,6 +1,6 @@
 # Set Extra SERP tasks
 
-Original docs can be found at https://docs.dataforseo.com/?php#setting-rank-tasks
+Original docs can be found at https://docs.dataforseo.com/#setting-extra-serp-tasks
 
 **Attention**
 Please notice that the **get()** method **isn't used**. The static call ::getAfterMerge() is used instead. Note that **the first setOpt() call should be static**
