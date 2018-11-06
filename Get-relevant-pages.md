@@ -15,10 +15,10 @@ Method: **get()** - calls api and returns an object [ResponseCollection](https:/
 require_once '../../../../vendor/autoload.php';
 
 use DFSClient\DFSClient;
-use DFSClient\Models\KeywordsFinderApi\Ranked_Keywords\RankedKeywords;
+use DFSClient\Models\KeywordsFinderApi\Relevant_Pages\RelevantPages;
 
 $DFSClient = new DFSClient('login','password');
-$model     = new RankedKeywords();
+$model     = new RelevantPages();
 
 $completed  = $model->setOpt('domain','dataforseo.com')
     ->setOpt('language', 'en')
