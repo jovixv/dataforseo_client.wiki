@@ -14,10 +14,10 @@ Method: **::getAfterMerge($pool)** - creates a single payload out of the list of
 require_once '../vendor/autoload.php';
 
 use DFSClient\DFSClient;
-use DFSClient\Models\MerchantApi\Google_Shopping\SettingGoogleShoppingTasks;
+use DFSClient\Models\KeywordsFinderApi\Suggested_Keywords\SuggestedKeywordsSetTask;
 
 $DFSClient = new DFSClient('Your Login','Your Password');
-$model   = new SettingGoogleShoppingTasks();
+$model   = new SuggestedKeywordsSetTask();
 
 $pool=[]; // array with objects.
 
@@ -27,7 +27,7 @@ for($i=0; $i<3; $i++){
         ->setPostId($i); //- you can use postId method, if you want set custom id for payload array.
 }
 
-$completed = SettingGoogleShoppingTasks::getAfterMerge($pool);
+$completed = SuggestedKeywordsSetTask::getAfterMerge($pool);
 
 if (!$completed->isSuccessful())
     dd($completed);
