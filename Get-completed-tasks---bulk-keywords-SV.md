@@ -14,7 +14,7 @@ use DFSClient\Models\KeywordsDataApi\Bulk_Keyword_Search_Volume\BulkKeywordSearc
 $DFSClient = new DFSClient('Your Login','Your Password');
 $model     = new BulkKeywordSearchVolumeGetCompletedTask();
 
-$completed = $model->get(); // if you want add task_id, use ->setExtraToRequestUrl($task_id);
+$completed = $model->get(); 
 
 if (!$completed->isSuccessful())
     dd($completed);
