@@ -17,7 +17,7 @@ require_once '../vendor/autoload.php';
 use DFSClient\DFSClient;
 use DFSClient\Models\KeywordsDataApi\Bulk_Keyword_Search_Volume\BulkKeywordSearchVolumeSetTask;
 
-$DFSClient = new DFSClient('igrolan@gmail.com', '8CKHKXM8YnGoFJfr');
+$DFSClient = new DFSClient('Login', 'Password');
 $model     = new BulkKeywordSearchVolumeSetTask();
 
 $pool=[]; // array with objects.
