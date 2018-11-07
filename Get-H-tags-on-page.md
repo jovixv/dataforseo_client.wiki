@@ -13,10 +13,10 @@ use DFSClient\Models\OnPageApi\GetHTagsOnPage;
 
 
 $DFSClient = new DFSClient('login','password');
-$model     = new GetHTagsOnPage();
-$task_id   = '5454654';
+$task_id   = '123456789';
+$page = "'/page/on/site.html'";
 
-$completed = $model->setExtraToRequestUrl($task_id)->get();
+$completed = $model->setExtraToRequestUrl($task_id)->setExtraToRequestUrl($page)->get();
 
 if (!$completed->isSuccessful())
     dd($completed);
