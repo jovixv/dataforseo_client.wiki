@@ -1,9 +1,9 @@
-ResponseCollection объект который отвечает за обработку данных, после выполнения http запроса.
+ResponseCollection is an object responsible for data processing after execution of the HTTP request. 
 
-Возвращается после вызова методов: get(), getAfterMerge()
+It's returned after you call the following methods: get(), getAfterMerge()
 
-В данный момент можно выделить 2 основных поведения этого класса.
+At the moment only two behaviors of this class can be singled out: 
 
-1. После получения json, свойству **response**  назначается декодированый json, но вам не обязательно всегда обращаться к response, класс использует магический метод __get(), в котором идет обращение к свойству response, это позволяет вам обращаться с этим объектом как с декодированым json DFS. Но это не обязательное условие, вы можете использовать response. 
+1. After obtaining json, the **response** property is assigned with a decoded json, but you don't have to always call the response since the class is using a magical method __get(), which directly calls the response property. That allows calling this object with the decoded json DFS. However, it's not a mandatory condition, so you can use the response instead.  
 
-2. Второй особенностью является реализация Traversable в виде ItteratorAgregate, это говорит о том что - при прохождении циклом foreach по данному объекту, вы будете получать основной результат из выбранного вами API. По дефолту путь к этим данным задается в каждой модели, cвойством $pathToMainData и является обязательным параметром, при построении запроса до вызова get(), getAfterMerge() вы можете задать этот патч в ручную, смотрите в AbstractModel
+2. The second feature is the implementation of Traversable in the form of the ItteratorAgregate, which means that while passing the for each cycle by this object, you will be gettin the main result of the selected API. By default, the path to this data is set in each model by the mandatory $pathToMainData parameter. If you want to set your own path, use the setPathToMainData(), which we described in the Abstract Model, but you must call it before choosing the get() or getAfterMerge methods.
