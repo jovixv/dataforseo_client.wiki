@@ -4,7 +4,7 @@
 2. [Installation](https://github.com/jovixv/dataforseo_client/wiki/Installation)
 3. [Configuration](https://github.com/jovixv/dataforseo_client/wiki/Configuration)
 4. [Base Usage](https://github.com/jovixv/dataforseo_client/wiki/Base-Usage)
-5. [Response Call](https://github.com/jovixv/dataforseo_client/wiki/Response-Call)
+5. [Response Collection](https://github.com/jovixv/dataforseo_client/wiki/ResponseCollection)
 6. [Abstract Model](https://github.com/jovixv/dataforseo_client/wiki/Abstract-Model)
 
 ## DataForSEO APIs ##
