@@ -16,7 +16,7 @@ $DFSClient = new DFSClient('login','password');
 $model     = new GetHTagsOnPage();
 $task_id   = '5454654';
 
-$completed = $model->setExtraToRequestUrl(task_id)->get();
+$completed = $model->setExtraToRequestUrl($task_id)->get();
 
 if (!$completed->isSuccessful())
     dd($completed);
