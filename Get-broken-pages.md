@@ -14,8 +14,9 @@ use DFSClient\Models\OnPageApi\GetBrokenPages;
 
 $DFSClient = new DFSClient('login','password');
 $model     = new GetBrokenPages();
+$task_id   = '5454654';
 
-$completed = $model->setExtraToRequestUrl()->get();
+$completed = $model->setExtraToRequestUrl(task_id)->get();
 
 if (!$completed->isSuccessful())
     dd($completed);
