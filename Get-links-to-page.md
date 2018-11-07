@@ -1,4 +1,4 @@
-# Get broken pages
+# Get links to page
 
 Original docs can be found at https://docs.dataforseo.com/#get-links-to-page
 
