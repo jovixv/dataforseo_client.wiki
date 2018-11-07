@@ -1,9 +1,9 @@
 
-# Методы, доступные для использования в компоновке с Builder.
+# Methods available for use with the configuration of the Builder. 
 
-* ```->setOpt('field', 'value')``` - данные метод является сокращением к setOption, первый аргумент это поле которое использует DFS, второй его значение. 
+* ```->setOpt('field', 'value')``` - this method is the abridge of setOption, where the first argument is a field used by DataForSEO, the second is its value. 
 
-* ```setExtraToRequestUrl($param)``` - данный метод, добавляет любое значение в url запроса. Пример, до выполнения этого метода, url был: dataforseo.com/kwrd_sv_batch_tasks_get, **после выполнения метода** становится: dataforseo.com/kwrd_sv_batch_tasks_get/$yourparam. 
+* ```setExtraToRequestUrl($param)``` - this method adds a particular value to the request's URL. For example, before executing this method, the url was: dataforseo.com/kwrd_sv_batch_tasks_get, **after executing the method** becomes: dataforseo.com/kwrd_sv_batch_tasks_get/$yourparam. 
 ```php
     public function setExtraToRequestUrl($extra)
     {
@@ -13,7 +13,7 @@
     }
 ```
 
-* ```setTimeOut($newTimeout)``` - Устанавливает новый таймаут, для каждого запроса.
+* ```setTimeOut($newTimeout)``` - Sets a new timeout for each request.
  ```php
     public function setTimeOut($newTimeout)
     {
@@ -24,7 +24,7 @@
  ```
 
 
-* ```setMethod($newMethod)``` - Устанавливает метод http запроса, GET,POST, DELETE, etc.
+* ```setMethod($newMethod)``` - Sets the method of an http request: GET,POST, DELETE, etc.
  ```php
     public function setMethod($newMethod)
     {
@@ -34,7 +34,7 @@
     }
  ```
 
-* ```setUrl($newUrl)``` - Задает полностью новый url.
+* ```setUrl($newUrl)``` - Sets a completely new URL. 
  ```php
     public function setUrl($newUrl)
     {
@@ -44,7 +44,7 @@
     }
  ```
 
-* ```setApiVersion($newVersion)``` - Задать версию api которая будет использоваться в запросе.
+* ```setApiVersion($newVersion)``` - Set a particular version of the API that will be used in the request. 
  ```php
     public function setApiVersion($newVersion)
     {
@@ -54,7 +54,7 @@
     }
  ```
 
-* ```setPostId($id)``` - Задать ключ для массива в payload, где ключ будет равным $id. 
+* ```setPostId($id)``` - Set a key for an array in the payload, where a key will be equal to the $id. 
  ```php
     public function setPostId($id)
     {
@@ -64,7 +64,7 @@
     }
  ```
 
-* ```setPathToMainData($newPath)``` - Поскольку при итерации ResponseCollection, вы получаете основные данные из запроса, вы можете самостоятельно указать путь к этим данным, после чего при итерации циклом foreach, вы сможете получить доступ к данным которые вы указали в $newPath.
+* ```setPathToMainData($newPath)``` - Since you receive all the main data for the request at the point of iteration, you can set a route to this data yourself. This way, you can access the data that you specified in the $newPath at the point of iteration by the foreach cycle. 
  ```php
     public function setPathToMainData($newPath)
     {
@@ -74,8 +74,8 @@
     }
  ```
 
-* ``` setRequestToFunction($newRequestToFunction)``` - Имя функции, это конечный url адрес у DFSAPI. 
-Пример:  https://api.dataforseo.com/v2/kwrd_sv_batch_tasks_get/$task_id, **в данном примере функцией является: kwrd_sv_batch_tasks_get**
+* ``` setRequestToFunction($newRequestToFunction)``` - The name of the function, this is the end url of the DFSAPI API.
+Example:  https://api.dataforseo.com/v2/kwrd_sv_batch_tasks_get/$task_id, **in this example the function is kwrd_sv_batch_tasks_get**
  ```php
     public function setRequestToFunction($newRequestToFunction)
     {
