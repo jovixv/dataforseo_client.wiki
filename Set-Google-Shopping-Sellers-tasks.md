@@ -1,4 +1,4 @@
-# Set Google Shopping Shops tasks
+# Set Google Shopping Sellers tasks
 
 Original docs can be found at https://docs.dataforseo.com/#setting-google-shopping-shops-tasks
 
